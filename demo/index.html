@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoverFX — 封面跟随音乐动效（独立演示）</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #101013; color: #e8e6e3;
+         font: 14px/1.6 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+  p.sub { margin: 0 0 20px; color: #8b8b93; font-size: 13px; }
+  #cv { width: 100%; max-width: 560px; aspect-ratio: 1/1; display: block;
+        margin: 0 auto; border-radius: 12px; background: #000; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+         justify-content: center; margin: 16px 0 8px; }
+  button, label.file { background: #232329; color: #e8e6e3; border: 1px solid #33333c;
+         border-radius: 8px; padding: 7px 14px; font-size: 13px; cursor: pointer; }
+  button:hover, label.file:hover { background: #2c2c34; }
+  input[type=file] { display: none; }
+  .meters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 16px 0 0; }
+  .m { background: #191920; border-radius: 8px; padding: 8px 10px; }
+  .m b { display: block; font-size: 11px; color: #8b8b93; font-weight: 400; }
+  .m i { display: block; height: 4px; background: #2c2c34; border-radius: 2px; margin-top: 6px; overflow: hidden; }
+  .m i span { display: block; height: 100%; width: 0; background: #d8a25a; }
+  .note { color: #77777f; font-size: 12px; margin-top: 18px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CoverFX 独立演示</h1>
+  <p class="sub">一张专辑封面 + 一段音乐 → 分层的打光、自发光、动态元素、剧场落幕。全部是像素级合成，不扭曲原图。</p>
+
+  <canvas id="cv" width="720" height="720"></canvas>
+
+  <div class="bar">
+    <label class="file">选择音频<input id="file" type="file" accept="audio/*"></label>
+    <button id="play">播放 / 暂停</button>
+    <button id="mode">当前：演示节拍</button>
+  </div>
+
+  <div class="meters">
+    <div class="m"><b>低频</b><i><span id="mb"></span></i></div>
+    <div class="m"><b>中频</b><i><span id="mm"></span></i></div>
+    <div class="m"><b>高频</b><i><span id="mh"></span></i></div>
+    <div class="m"><b>拍点</b><i><span id="mo"></span></i></div>
+  </div>
+
+  <p class="note">没有音频时会用合成节拍驱动，只为看清各通道是否在动。</p>
+</div>
+
+<!-- 只加载压缩后的产物；源码在私有仓库 coverfx-core 中维护 -->
+<script src="../dist/coverfx.min.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

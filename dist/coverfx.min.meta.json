@@ -1,0 +1,10 @@
+{
+  "version": "0.7.26",
+  "inputs": [
+    "core/scene-renderer.js",
+    "core/fxlib.js",
+    "core/scene2d.js"
+  ],
+  "bytes": 80613,
+  "built": "2026-12-15T13:36:58.670Z"
+}
