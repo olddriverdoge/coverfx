@@ -19,8 +19,8 @@
 | `demo/demo.js` | 5099 | `dec15bdde5aea19a82aa301b46f8e3a817329885924ff4841758c3fe5570d967` |
 | `demo/index.html` | 2740 | `f4169c9271e57ceeff6189e596b75c4c619da06ec580adb245d234434cf67a39` |
 | `demo/sample-scene.json` | 8338 | `de0048ba117d71d00ab1e48c0bed5e1637f139cb613e9a5f59c9004cb9320712` |
-| `dist/coverfx.min.js` | 87744 | `a969c16af6f6fa513984cd644f4af0e5536ad216b36332f784ab5d0cc625ec61` |
-| `dist/coverfx.min.meta.json` | 174 | `03329e261d6fd06392207cd9a2ae33a921f2304fd351eea77fb176ce614ba5ae` |
+| `dist/coverfx.min.js` | 87990 | `73ad2999f123490fbbbd10126a4e076bdcdd36ec25750f4fa989419c5f77b5d7` |
+| `dist/coverfx.min.meta.json` | 174 | `cd531fef32db6feb04cadc6606691346ae37fdebb406334935cdc566e412e6df` |
 
 ## 说明
 
