@@ -56,7 +56,7 @@ s.setAudio({bass, mid, high, onset});
 ## 目录
 
 ```
-dist/    预编译产物 coverfx.min.js（单文件，无依赖，84.5KB / gzip 28.0KB）
+dist/    预编译产物 coverfx.min.js（单文件，无依赖，84.7KB / gzip 28.1KB）
 demo/    可直接跑的演示（只依赖 dist/ 里的产物）
 API.md   接口文档：渲染器 API、scene.json 结构、原生音频接入
 ```

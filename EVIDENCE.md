@@ -15,12 +15,12 @@
 | `API.md` | 3491 | `081e09a7c47783f74577f11c2950549b2ac3b5d3f419c1eda51c80fc46abd038` |
 | `LICENSE` | 1173 | `dbd3e48d74e67de11e2aef51bd9bd93ddab045bf95bf205e398d3ffa713495f9` |
 | `NOTICE.md` | 702 | `a5d6f5b59985e558f6881c3ce3059d3ec489bca4245dd7e4ce9d9e769ac77d9b` |
-| `README.md` | 4168 | `14b3f7f959feb12cf89ed55c1ef5a776510de778b724d958d637ce94a06d2523` |
+| `README.md` | 4168 | `5b44430bc9f22021688714573d916e2b0fc343ccaf4425b0d2827c7034d99858` |
 | `demo/demo.js` | 5099 | `dec15bdde5aea19a82aa301b46f8e3a817329885924ff4841758c3fe5570d967` |
 | `demo/index.html` | 2740 | `f4169c9271e57ceeff6189e596b75c4c619da06ec580adb245d234434cf67a39` |
 | `demo/sample-scene.json` | 8338 | `de0048ba117d71d00ab1e48c0bed5e1637f139cb613e9a5f59c9004cb9320712` |
-| `dist/coverfx.min.js` | 86549 | `f217d8e18e5d170d504636490709cd81a871a90384bf32fbaf4905cba12c5ffd` |
-| `dist/coverfx.min.meta.json` | 174 | `7f46059bbe2e1f0fe0d9719dc93d0c7bcaec77e7011db0d0b248de1410e3c08b` |
+| `dist/coverfx.min.js` | 86764 | `8fdaf2312bbef1eb4b2f2f0d28bb79267c18270cd31bf0fe7861208c3277ab8f` |
+| `dist/coverfx.min.meta.json` | 174 | `c751273fa1cba34644165df71dd0510d6e5e238e609bf24ba9be827d517c2812` |
 
 ## 说明
 
